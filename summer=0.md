@@ -4,7 +4,7 @@
 <body>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <h1>Why I Think Summer is The Worst Season</h1>
-<p>There are 4 seasons on Earth. These seasons are Winter, Fall, Spring, and Summer. Many people have reasons to think that their favorite season is the best. This is a pretty normal thing to have, <a href="https://github.com/Aiden-Thompson/TEALS/wiki/winter#1">I even have my own</a>. I do know that one season should be NO ONE'S favorite, Summer.</p>
+<p>There are 4 seasons on Earth. These seasons are Winter, Fall, Spring, and Summer. Many people have reasons to think that their favorite season is the best. This is a pretty normal thing to have, <a href="https://github.com/Aiden-Thompson/TEALS/wiki/winter%231">I even have my own</a>. I do know that one season should be NO ONE'S favorite, Summer.</p>
 
 <h2>The Inescapable Heat</h2>
 <p>This is easily the worst part about Summer. I do not see how anyone can like Summer with the heat. It is like playing hide and seek in an open field. It can easily find you, and it is impossible for you to hide. You can't go to a pool. Public ones are not an option because the Corona Virus is still around and private ones are not because you will have to buy a private pool. Fans and air conditioners will help but not really deal with it. Cold drinks are a short-term relief. There is no escape.</p>
