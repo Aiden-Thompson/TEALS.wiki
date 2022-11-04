@@ -12,5 +12,14 @@
 
 <h3>Winter</h3>
 <p><a href="https://github.com/Aiden-Thompson/TEALS/wiki/winter%231">Since I already made a page talking about how Winter is my favorite season,</a> my reasons will be summarized.</p>
-<p>I really like the weather and the snow
+<p>I really like the weather and the snow. I also like the different seasonal foods. I enjoy the seasonal movies or episodes during Winter.
+
+<h3>Summer</h3>
+<p>The reasons for my ranking will be summarized. I hate the heat.</p>
+
+<h3>Autumn</h3>
+<p>I like the leaves and the seasonal foods.</p>
+
+<h3>Spring</h3>
+<p>I do not like the pollen.</p>
  
