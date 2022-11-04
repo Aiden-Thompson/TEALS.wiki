@@ -1,7 +1,3 @@
-<!DOCTYPE html>
-<html>
-<head>
-<body>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <h1>Why I Think Summer is The Worst Season</h1>
 <p>There are 4 seasons on Earth. These seasons are Winter, Fall, Spring, and Summer. Many people have reasons to think that their favorite season is the best. This is a pretty normal thing to have, <a href="https://github.com/Aiden-Thompson/TEALS/wiki/winter%231">I even have my own</a>. I do know that one season should be NO ONE'S favorite, Summer.</p>
