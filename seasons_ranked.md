@@ -15,7 +15,7 @@
 <p>I really like the weather and the snow. I also like the different seasonal foods. I enjoy the seasonal movies or episodes during Winter.
 
 <h3>Summer</h3>
-<p>The reasons for my ranking will be summarized. I hate the heat.</p>
+<p>The reasons for my ranking will be summarized, since <a href="https://github.com/Aiden-Thompson/TEALS/wiki/summer=0">I have already made a page about my opinion of Summer. I hate the heat.</p>
 
 <h3>Autumn</h3>
 <p>I like how the leaves in the trees change color. I also like the different foods, an example would be the multiple pumpkin/pumpkin spice flavors of some foods. I also like how it can be cold sometimes.</p>
