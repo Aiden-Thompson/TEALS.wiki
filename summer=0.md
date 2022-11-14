@@ -7,7 +7,7 @@
 <p>It can easily find you, and it is impossible for you to hide. You can't go to a pool. Public ones are not an option because the Corona Virus is still around and private ones are not because you will have to buy a private pool. Fans and air conditioners will help but not really deal with it. Cold drinks are a short-term relief. There is no escape.</p>
 
 <h2>Summer Break</h2>
-<p> Summer Break is nice. A nice 2 month long break from school is good. I only have one problem with it. The problem is that it occurs in Summer. A break should be spent relaxing and just having fun. 
+<p> Summer Break is nice. A nice 2 month long break from school is good. I only have one problem with it. The problem is that it occurs in Summer. A break should be spent relaxing and just having fun. It is quite hard to have fun in the insane heat. Summer Break could be much better, if it would just be in any other season.
 
 
 <body>
