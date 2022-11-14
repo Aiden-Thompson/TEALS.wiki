@@ -18,8 +18,8 @@
 <p>The reasons for my ranking will be summarized. I hate the heat.</p>
 
 <h3>Autumn</h3>
-<p>I like the leaves and the seasonal foods.</p>
+<p>I like how the leaves in the trees change color. I also like the different foods, an example would be the multiple pumpkin/pumpkin spice flavors of some foods. I also like how it can be cold sometimes.</p>
 
 <h3>Spring</h3>
-<p>I do not like the pollen.</p>
+<p>I do not like pollen. Pollen is the only thing I really hate about Spring. Spring isn't bad, it's just not as good as Autumn or Winter.</p>
  
