@@ -5,7 +5,7 @@
 <p>There is no relation to <a href="https://www.fourseasons.com/atlanta">The 4 Seasons Hotel.</a></p>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<h3>Navigation</h3> 
+### Navigation
 * [Why Winter is The Best Season](winter#1)
 * [Summer is The Worst Season](summer=0)      
 * [My Personal Ratings of The 4 Seasons](seasons_ranked)               
