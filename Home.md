@@ -11,5 +11,4 @@
 ### Navigation
 * [Why Winter is The Best Season](winter#1)
 * [Summer is The Worst Season](summer=0)      
-* [My Personal Ratings of The 4 Seasons](seasons_ranked)               
-
+* [My Personal Ratings of The 4 Seasons](seasons_ranked)            
