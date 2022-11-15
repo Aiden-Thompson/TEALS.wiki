@@ -1,3 +1,4 @@
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <h1>The Four Seasons Ranked</h1>
 
 <p>I prefer certain seasons over others. I want to show you which ones are my favorites and which ones are not. The reasons for my rankings will be included.</p>
