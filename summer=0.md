@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
+<link rel="stylesheet" href="styling.css">
 </head>
 <body>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
